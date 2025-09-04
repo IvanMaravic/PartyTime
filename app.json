@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "partytime",
+    "slug": "partytime",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/partytime.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/partytime.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "androidStatusBar": {
+      "backgroundColor": "#000000",  
+      "barStyle": "light-content"  
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/partytime.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.ivan00.partytime"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "b880e0ae-45be-4a27-a2b6-8d09032d1c66"
+      }
+    }
+  }
+}
